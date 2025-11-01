@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>心理咨询服务协议</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f5f5;
+            padding: 15px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 24px;
+        }
+        
+        h2 {
+            color: #34495e;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 18px;
+            border-left: 4px solid #3498db;
+            padding-left: 10px;
+        }
+        
+        p {
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+        
+        .form-group {
+            margin: 20px 0;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 5px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #555;
+        }
+        
+        .form-group input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+        
+        .signature-area {
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .signature-canvas {
+            border: 2px solid #3498db;
+            border-radius: 5px;
+            cursor: crosshair;
+            touch-action: none;
+            display: block;
+            margin: 10px auto;
+            background: white;
+        }
+        
+        .button-group {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+        
+        button {
+            padding: 12px 30px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .btn-primary {
+            background: #3498db;
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: #2980b9;
+        }
+        
+        .btn-secondary {
+            background: #95a5a6;
+            color: white;
+        }
+        
+        .btn-secondary:hover {
+            background: #7f8c8d;
+        }
+        
+        .btn-success {
+            background: #27ae60;
+            color: white;
+            font-size: 18px;
+            padding: 15px 40px;
+        }
+        
+        .btn-success:hover {
+            background: #229954;
+        }
+        
+        .agreement-content {
+            max-height: 500px;
+            overflow-y: auto;
+            padding: 20px;
+            background: #fafafa;
+            border: 1px solid #e0e0e0;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        
+        .important {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        
+        .success-message {
+            display: none;
+            background: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+            text-align: center;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 15px;
+            }
+            
+            h1 {
+                font-size: 20px;
+            }
+            
+            .signature-canvas {
+                width: 100% !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>心理咨询服务协议</h1>
+        
+        <div class="agreement-content">
+            <p><strong>咨询机构/咨询师：</strong>[您的机构名称/姓名及资质]</p>
+            <p><strong>签署日期：</strong><span id="currentDate"></span></p>
+            
+            <h2>一、咨询服务说明</h2>
+            <p>心理咨询是咨询师协助来访者解决心理问题的过程。咨询师运用心理学的理论和方法，帮助来访者发现和挖掘自身潜力，改善认知模式，提高适应能力。</p>
+            <p class="important">重要声明：心理咨询不是心理治疗，不能替代医学治疗。如来访者患有精神疾病或心理障碍，应到具有资质的医疗机构就诊。</p>
+            
+            <h2>二、保密原则与例外</h2>
+            <p>咨询师严格遵守《中华人民共和国民法典》及相关职业伦理守则，对咨询内容予以保密。</p>
+            <p><strong>保密例外情况：</strong></p>
+            <p>1. 来访者有伤害自身或他人的明确危险<br>
+            2. 来访者有致命性传染疾病且可能危及他人<br>
+            3. 未成年人受到性侵犯或虐待<br>
+            4. 法律规定需要披露的情况<br>
+            5. 来访者书面同意的情况<br>
+            6. 咨询师在专业督导中讨论个案（会隐去身份信息）</p>
+            
+            <h2>三、咨询设置</h2>
+            <p><strong>咨询时长：</strong>每次50分钟<br>
+            <strong>咨询频率：</strong>每周1-2次，具体可协商调整<br>
+            <strong>咨询方式：</strong>在线视频咨询</p>
+            
+            <h2>四、费用与支付</h2>
+            <p><strong>咨询费用：</strong>每次人民币____元<br>
+            <strong>支付方式：</strong>微信/支付宝转账</p>
+            
+            <h2>五、预约、迟到与取消</h2>
+            <p>1. 来访者应提前预约咨询时间<br>
+            2. 如需取消或更改，请至少提前24小时通知<br>
+            3. 未提前通知的爽约或迟到超过15分钟，需支付50%的费用</p>
+            
+            <h2>六、风险提示</h2>
+            <p>1. 心理咨询可能引发情绪波动，属于正常现象<br>
+            2. 咨询效果因人而异，无法保证特定结果<br>
+            3. 咨询效果需要来访者的积极配合和时间投入</p>
+            
+            <h2>七、危机处理</h2>
+            <p><strong>紧急情况联系：</strong><br>
+            全国心理援助热线：010-82951332<br>
+            危及生命请立即拨打：120急救或110报警</p>
+            
+            <h2>八、终止咨询</h2>
+            <p>任何一方均可提出终止咨询，建议提前至少一次咨询告知对方。</p>
+            
+            <h2>九、电子签名说明</h2>
+            <p>根据《中华人民共和国电子签名法》，本协议采用电子签名方式签署，与纸质签名具有同等法律效力。签署即表示您已充分阅读、理解并同意遵守本协议的所有条款。</p>
+        </div>
+        
+        <div class="form-group">
+            <label for="clientName">来访者姓名：</label>
+            <input type="text" id="clientName" placeholder="请输入您的姓名" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="clientPhone">联系电话：</label>
+            <input type="tel" id="clientPhone" placeholder="请输入您的手机号" required>
+        </div>
+        
+        <div class="signature-area">
+            <h2>来访者签名</h2>
+            <p style="color: #666; font-size: 14px;">请在下方空白区域用手指或鼠标签名</p>
+            <canvas id="clientSignature" class="signature-canvas" width="600" height="200"></canvas>
+            <div class="button-group">
+                <button class="btn-secondary" onclick="clearSignature('client')">清除重签</button>
+            </div>
+        </div>
+        
+        <div class="signature-area">
+            <h2>咨询师签名</h2>
+            <canvas id="counselorSignature" class="signature-canvas" width="600" height="200"></canvas>
+            <div class="button-group">
+                <button class="btn-secondary" onclick="clearSignature('counselor')">清除重签</button>
+            </div>
+        </div>
+        
+        <div class="success-message" id="successMessage">
+            协议已成功生成！PDF文件即将下载...
+        </div>
+        
+        <div class="button-group" style="margin-top: 30px;">
+            <button class="btn-success" onclick="generatePDF()">生成并下载协议PDF</button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    
+    <script>
+        // 设置当前日期
+        document.getElementById('currentDate').textContent = new Date().toLocaleDateString('zh-CN');
+        
+        // 签名功能
+        function setupSignature(canvasId) {
+            const canvas = document.getElementById(canvasId);
+            const ctx = canvas.getContext('2d');
+            let isDrawing = false;
+            let lastX = 0;
+            let lastY = 0;
+            
+            // 设置画笔
+            ctx.strokeStyle = '#000';
+            ctx.lineWidth = 2;
+            ctx.lineCap = 'round';
+            ctx.lineJoin = 'round';
+            
+            function getPosition(e) {
+                const rect = canvas.getBoundingClientRect();
+                const scaleX = canvas.width / rect.width;
+                const scaleY = canvas.height / rect.height;
+                
+                if (e.touches) {
+                    return {
+                        x: (e.touches[0].clientX - rect.left) * scaleX,
+                        y: (e.touches[0].clientY - rect.top) * scaleY
+                    };
+                }
+                return {
+                    x: (e.clientX - rect.left) * scaleX,
+                    y: (e.clientY - rect.top) * scaleY
+                };
+            }
+            
+            function startDrawing(e) {
+                e.preventDefault();
+                isDrawing = true;
+                const pos = getPosition(e);
+                lastX = pos.x;
+                lastY = pos.y;
+            }
+            
+            function draw(e) {
+                if (!isDrawing) return;
+                e.preventDefault();
+                
+                const pos = getPosition(e);
+                ctx.beginPath();
+                ctx.moveTo(lastX, lastY);
+                ctx.lineTo(pos.x, pos.y);
+                ctx.stroke();
+                
+                lastX = pos.x;
+                lastY = pos.y;
+            }
+            
+            function stopDrawing() {
+                isDrawing = false;
+            }
+            
+            // 鼠标事件
+            canvas.addEventListener('mousedown', startDrawing);
+            canvas.addEventListener('mousemove', draw);
+            canvas.addEventListener('mouseup', stopDrawing);
+            canvas.addEventListener('mouseout', stopDrawing);
+            
+            // 触摸事件
+            canvas.addEventListener('touchstart', startDrawing);
+            canvas.addEventListener('touchmove', draw);
+            canvas.addEventListener('touchend', stopDrawing);
+        }
+        
+        // 初始化两个签名画布
+        setupSignature('clientSignature');
+        setupSignature('counselorSignature');
+        
+        // 清除签名
+        function clearSignature(type) {
+            const canvasId = type === 'client' ? 'clientSignature' : 'counselorSignature';
+            const canvas = document.getElementById(canvasId);
+            const ctx = canvas.getContext('2d');
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+        }
+        
+        // 生成PDF
+        async function generatePDF() {
+            const clientName = document.getElementById('clientName').value;
+            const clientPhone = document.getElementById('clientPhone').value;
+            
+            if (!clientName || !clientPhone) {
+                alert('请填写完整的个人信息');
+                return;
+            }
+            
+            // 检查签名
+            const clientCanvas = document.getElementById('clientSignature');
+            const counselorCanvas = document.getElementById('counselorSignature');
+            
+            if (isCanvasBlank(clientCanvas)) {
+                alert('请完成来访者签名');
+                return;
+            }
+            
+            if (isCanvasBlank(counselorCanvas)) {
+                alert('请完成咨询师签名');
+                return;
+            }
+            
+            // 显示成功消息
+            document.getElementById('successMessage').style.display = 'block';
+            
+            // 使用 jsPDF 生成 PDF
+            const { jsPDF } = window.jspdf;
+            const pdf = new jsPDF('p', 'mm', 'a4');
+            
+            // 设置中文字体（使用内置字体）
+            pdf.setFont('helvetica');
+            
+            // 添加标题
+            pdf.setFontSize(18);
+            pdf.text('心理咨询服务协议', 105, 20, { align: 'center' });
+            
+            // 添加基本信息
+            pdf.setFontSize(12);
+            let y = 35;
+            pdf.text(`来访者姓名: ${clientName}`, 20, y);
+            y += 8;
+            pdf.text(`联系电话: ${clientPhone}`, 20, y);
+            y += 8;
+            pdf.text(`签署日期: ${document.getElementById('currentDate').textContent}`, 20, y);
+            y += 15;
+            
+            // 添加协议内容（简化版）
+            pdf.setFontSize(10);
+            const content = [
+                '本协议已由双方电子签名确认，根据《中华人民共和国电子签名法》，',
+                '电子签名与手写签名具有同等法律效力。',
+                '',
+                '协议要点：',
+                '1. 双方已充分阅读并理解协议全部条款',
+                '2. 咨询费用、时长、频率已明确约定',
+                '3. 保密原则及例外情况已告知',
+                '4. 风险提示及危机处理方式已知晓'
+            ];
+            
+            content.forEach(line => {
+                pdf.text(line, 20, y);
+                y += 7;
+            });
+            
+            // 添加签名图片
+            y += 10;
+            pdf.text('来访者签名:', 20, y);
+            const clientSig = clientCanvas.toDataURL('image/png');
+            pdf.addImage(clientSig, 'PNG', 20, y + 5, 80, 30);
+            
+            y += 45;
+            pdf.text('咨询师签名:', 20, y);
+            const counselorSig = counselorCanvas.toDataURL('image/png');
+            pdf.addImage(counselorSig, 'PNG', 20, y + 5, 80, 30);
+            
+            // 保存PDF
+            const filename = `心理咨询协议_${clientName}_${new Date().toLocaleDateString('zh-CN').replace(/\//g, '')}.pdf`;
+            pdf.save(filename);
+            
+            // 3秒后隐藏成功消息
+            setTimeout(() => {
+                document.getElementById('successMessage').style.display = 'none';
+            }, 3000);
+        }
+        
+        // 检查画布是否为空
+        function isCanvasBlank(canvas) {
+            const ctx = canvas.getContext('2d');
+            const pixelBuffer = new Uint32Array(
+                ctx.getImageData(0, 0, canvas.width, canvas.height).data.buffer
+            );
+            return !pixelBuffer.some(color => color !== 0);
+        }
+    </script>
+</body>
+</html>
